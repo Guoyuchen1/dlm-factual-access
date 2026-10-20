@@ -1,0 +1,14 @@
+torch>=2.1
+transformers==4.46.3        # remote code of LLaDA-8B / Dream-7B
+numpy
+tqdm
+matplotlib
+# retrieval
+pandas
+pyarrow                     # HotpotQA parquet
+scipy
+scikit-learn
+nltk
+huggingface_hub
+datasets                    # WikiText-103 streaming for the key covariance (optional)
+pyyaml                      # only for the upstream DiffRetriever / PromptReps baselines
